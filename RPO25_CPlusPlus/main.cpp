@@ -6,10 +6,14 @@
 int main()
 {
     setlocale(LC_ALL, "RU");
-    
-    std::string text;
-    std::cout << "Введите текст: " << std::endl;
-    std::cin >> text;
+
+    std::string login, code, message;
+    std::cout << "Введите логин: ";
+    std::cin >> login;
+    std::cout << "\nВведите код подтверждения: ";
+    std::cin >> code;
+    std::cout << "\nВведите сообщение: ";
+    std::cin >> message;
 
     // Создание объекта шаблона по которому будет производиться поиск в тексте
     // В данном примере шаблон говори о: 
